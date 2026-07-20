@@ -31,7 +31,7 @@ pip install opencv-python numpy
 ## Usage
 
 ```bash
-python blue_detector.py
+python blueornot.py
 ```
 
 - Hold up a blue object (pen cap, phone case, blue paper, your brand-new T-shirt, game controller.. etc.) in front of your webcam
